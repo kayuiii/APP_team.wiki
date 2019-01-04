@@ -8,6 +8,6 @@ t-B组 经理陈嘉睿，已完成演讲
 
 * 已使用issue管理团队
 
-* issue共17条
+* issue共18条
 
-* commit共38条
+* commit共42条
