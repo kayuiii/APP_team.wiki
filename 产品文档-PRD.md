@@ -33,14 +33,22 @@
 
 7.[复习-流程图](https://kayuiii.github.io/APP_team/#g=1&p=%E5%A4%8D%E4%B9%A0%E4%BD%BF%E7%94%A8%E6%B5%81%E7%A8%8B%E5%9B%BE)
 
-8.[用户体系架构图]()
-
 
 #### PRD3：CMS产品信息设计
 
-1.[产品架构图]()
+1.[产品架构图](https://kayuiii.github.io/APP_CMS/#g=1&p=cms%E4%BA%A7%E5%93%81%E6%9E%B6%E6%9E%84)
 
-2.[用户体系]
+2.权限结构图
+
+* [普通用户权限架构图](https://kayuiii.github.io/APP_CMS/#g=1&p=%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90)
+
+* [内容管理权限架构图](https://kayuiii.github.io/APP_CMS/#g=1&p=%E8%A7%92%E8%89%B2%E6%9D%83%E9%99%90-%E5%86%85%E5%AE%B9%E7%AE%A1%E7%90%86)
+
+* [用户管理权限架构图](https://kayuiii.github.io/APP_CMS/#g=1&p=%E8%A7%92%E8%89%B2%E6%9D%83%E9%99%90-%E7%94%A8%E6%88%B7%E7%AE%A1%E7%90%86)
+
+* [数据管理权限架构图](https://kayuiii.github.io/APP_CMS/#g=1&p=%E8%A7%92%E8%89%B2%E6%9D%83%E9%99%90-%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86)
+
+* [管理员权限架构图](https://kayuiii.github.io/APP_CMS/#g=1&p=%E8%A7%92%E8%89%B2%E6%9D%83%E9%99%90-%E7%AE%A1%E7%90%86%E5%91%98)
 
 #### PRD4： 前端产品与CMS产品交互性 
 
@@ -48,7 +56,9 @@
 
 * 交互功能逻辑见：
 
-  * [1.2.2 设置角色](https://kayuiii.github.io/APP_team/#g=1&p=1_2_2_%E8%AE%BE%E7%BD%AE%E8%A7%92%E8%89%B2)
+  * 前端产品原型：[1.2.2 设置角色](https://kayuiii.github.io/APP_team/#g=1&p=1_2_2_%E8%AE%BE%E7%BD%AE%E8%A7%92%E8%89%B2)
+
+  * CMS产品原型：[1.2.2 图书上新](https://kayuiii.github.io/APP_CMS/#g=1&p=1_2_2%E5%9B%BE%E4%B9%A6%E4%B8%8A%E6%96%B0)
 
 
 #### PRD5： 前端产品逻辑性 
