@@ -48,6 +48,8 @@
 
 * 交互功能逻辑见：
 
+  * [1.2.2 设置角色](https://kayuiii.github.io/APP_team/#g=1&p=1_2_2_%E8%AE%BE%E7%BD%AE%E8%A7%92%E8%89%B2)
+
 
 #### PRD5： 前端产品逻辑性 
 见[前端产品PRD](https://kayuiii.github.io/APP_team/)
